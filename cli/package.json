@@ -32,8 +32,8 @@
   "dependencies": {
     "@frostoven/libsquoosh": "^0.4.8",
     "commander": "7.2.0",
-    "json5": "2.2.0",
+    "json5": "2.2.2",
     "kleur": "4.1.4",
-    "ora": "5.4.0"
+    "ora": "9.4.1"
   }
 }
